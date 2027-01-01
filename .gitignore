@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env*.local
+.neon
+.expo/
+expo-env.d.ts
+dist/
+*.log
+mobile/android/
+mobile/ios/
